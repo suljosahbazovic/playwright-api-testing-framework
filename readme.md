@@ -55,6 +55,13 @@ Run against a different environment:
 TEST_ENV=qa npx playwright test
 ```
 
+## Official web-site:
+
+```bash
+https://conduit.bondaracademy.com/
+https://conduit-api.bondaracademy.com/api
+```
+
 ---
 
 <p align="center"><sub>Licensed under Apache 2.0 · <a href="https://bondaracademy.com?utm_source=github&utm_medium=readme">Bondar Academy</a></sub></p>
